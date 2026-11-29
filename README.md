@@ -8,10 +8,10 @@
 - **Windows** · x64 · `v0.3.16` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-Windows-x64-v0.3.16.exe)
 - **Samsung** · Tizen · `v0.0.8` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-Samsung-Tizen-v0.0.8.wgt)
 - **LG** · webOS · `v0.0.10` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-LG-webOS-v0.0.10.ipk)
-- **Android TV** · `v0.3.20` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-Android-v0.3.20.apk)
+- **Android TV** · Next Kotlin · `v0.1.2` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/apks-2026-11-30/Next-Kotlin-v0.1.2.apk)
 - **Browser** · no install — [Open in your browser](https://comingupnext.web.app)
 
-<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned, Android is debug-signed.</sub>
+<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned. The Android TV download is the Next Kotlin shell (debug-signed); the signed JS shell `NextStream-Android-v0.3.34.apk` is in the same `apks-2026-11-30` release.</sub>
 
 <details>
 <summary>Install notes</summary>
@@ -19,7 +19,7 @@
 - **macOS** — Apple silicon only. Open the DMG and drag **NextStream** into Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway**.
 - **Windows** — Run the installer. SmartScreen may warn because it is unsigned; choose **More info → Run anyway** only if you trust the source.
 - **Samsung / LG** — Sideload the `.wgt` / `.ipk` through developer mode. The package version is the shell; the app version is shown inside NextStream.
-- **Android TV** — Sideload the `.apk`; enable **Install unknown apps** for your file manager or ADB first.
+- **Android TV** — Sideload `Next-Kotlin-v0.1.2.apk`; enable **Install unknown apps** for your file manager or ADB first. It is a debug build of the Kotlin visual shell; the engine, pairing and playback are the same JS shell's.
 
 </details>
 
