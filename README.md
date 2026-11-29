@@ -4,14 +4,14 @@
 
 ## Download
 
-- **macOS** · Apple silicon · `v0.3.16` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-macOS-arm64-v0.3.16.dmg)
-- **Windows** · x64 · `v0.3.16` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-Windows-x64-v0.3.16.exe)
-- **Samsung** · Tizen · `v0.0.8` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-Samsung-Tizen-v0.0.8.wgt)
-- **LG** · webOS · `v0.0.10` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-06/NextStream-LG-webOS-v0.0.10.ipk)
+- **macOS** · Apple silicon · `v0.3.20` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-macOS-arm64-v0.3.20.dmg)
+- **Windows** · x64 · `v0.3.19` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-Windows-x64-v0.3.19.exe)
+- **Samsung** · Tizen · `v0.0.10` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-Samsung-Tizen-v0.0.10.wgt)
+- **LG** · webOS · `v0.0.11` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-LG-webOS-v0.0.11.ipk)
 - **Android TV** · Next Kotlin · `v0.1.2` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/apks-2026-11-30/Next-Kotlin-v0.1.2.apk)
 - **Browser** · no install — [Open in your browser](https://comingupnext.web.app)
 
-<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned. The Android TV download is the Next Kotlin shell (debug-signed); the signed JS shell `NextStream-Android-v0.3.34.apk` is in the same `apks-2026-11-30` release.</sub>
+<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned; Windows 0.3.19 is the newest Windows build (0.3.20 has not been packaged). The Android TV download is the Next Kotlin shell (debug-signed); the signed JS shell `NextStream-Android-v0.3.34.apk` is in the same `apks-2026-11-30` release.</sub>
 
 <details>
 <summary>Install notes</summary>
