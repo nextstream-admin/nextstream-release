@@ -8,10 +8,10 @@
 - **Windows** · x64 · `v0.3.19` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-Windows-x64-v0.3.19.exe)
 - **Samsung** · Tizen · `v0.0.10` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-Samsung-Tizen-v0.0.10.wgt)
 - **LG** · webOS · `v0.0.11` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/installers-2026-11-30/NextStream-LG-webOS-v0.0.11.ipk)
-- **Android TV / Fire TV** · `v0.3.38` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/apks-2026-12-17/NextStream-Android-v0.3.38.apk)
+- **Android TV / Fire TV** · `v0.3.39` — [Download](https://github.com/nextstream-admin/nextstream-release/releases/download/apks-2026-12-17/NextStream-Android-v0.3.39.apk)
 - **Browser** · no install — [Open in your browser](https://comingupnext.web.app)
 
-<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned; Windows 0.3.19 is the newest Windows build (0.3.20 has not been packaged). The Android download is the signed NextStream Android shell 0.3.38 (minSdk 21, Android 5.0 / Fire OS 5 and newer); the archived Next Kotlin shell is no longer offered.</sub>
+<sub>The TV packages are shell loaders; their versions move separately from the app. macOS is unnotarized, Windows is unsigned; Windows 0.3.19 is the newest Windows build (0.3.20 has not been packaged). The Android download is the signed NextStream Android shell 0.3.39 (minSdk 21, Android 5.0 / Fire OS 5 and newer); the archived Next Kotlin shell is no longer offered.</sub>
 
 <details>
 <summary>Install notes</summary>
@@ -19,7 +19,7 @@
 - **macOS** — Apple silicon only. Open the DMG and drag **NextStream** into Applications. If macOS blocks it: **System Settings → Privacy & Security → Open Anyway**.
 - **Windows** — Run the installer. SmartScreen may warn because it is unsigned; choose **More info → Run anyway** only if you trust the source.
 - **Samsung / LG** — Sideload the `.wgt` / `.ipk` through developer mode. The package version is the shell; the app version is shown inside NextStream.
-- **Android TV / Fire TV** — Sideload `NextStream-Android-v0.3.38.apk`; enable **Install unknown apps** for your file manager or ADB first. It is the signed release shell (versionCode 46), minSdk 21, so it installs on Android 5.0+ and Fire OS 5+ (Fire TV Stick), where it lists as **Next**. 0.3.36 and 0.3.37 could not launch on Fire OS 5; 0.3.38 fixes both API 23 calls on the first-layout path.
+- **Android TV / Fire TV** — Sideload `NextStream-Android-v0.3.39.apk`; enable **Install unknown apps** for your file manager or ADB first. It is the signed release shell (versionCode 47), minSdk 21, so it installs on Android 5.0+ and Fire OS 5+ (Fire TV Stick), where it lists as **Next**. Verified on a Fire TV Stick 1st gen (Fire OS 5.1.1, API 22): the app opens to the “Connect your TV” pairing screen. 0.3.36–0.3.38 closed on launch on Fire OS 5; 0.3.39 fixes those API 23 drawable calls and the missing `ChapterMarks` constant state.
 
 </details>
 
